@@ -2,6 +2,13 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.70 (28 November 2026)
+
+- About me in Welcome and Second Brain offers five optional questions. Saved answers go with the start of each new chat when space remains after your other pins. You can edit or forget them.
+- When an agent has its own pet and you hide it (or its window is gone), the main pet now shows that agent working and finishing, as it does for an agent with no pet. A turn already running moves to the main pet at once, and back to the agent's own pet when you show it again. When the agent needs your OK, its own pet still comes back to ask.
+- In Teams, an agent's profile now says when its pet is hidden, instead of "On your desktop".
+- The pet no longer falls asleep while its agent is still working on a long step, such as a command that runs for minutes. It only dozes off when a long turn really has nothing going on, and it wakes as soon as the agent does something.
+
 ## 0.7.69 (27 November 2026)
 
 - The local brain now answers "I can't delete files" to more requests to delete a file or a folder named by its path or its file name: whatever its folders are called, when other requests are in the same message, when the files are listed on the lines below, and in long messages and messages with pasted text. Before, some folder and file names, some other words in the message, and notes MjPetz adds to it let the request go on to the model instead. Every request that got "I can't delete files" before still gets it. Not covered yet: other wordings ("get rid of", "rm", "del"), other languages, a drive or folder named without a slash ("Delete D:", "Delete AppData"), a request to write a command and then run it, and in a long message a delete that is not at the start of its sentence.
