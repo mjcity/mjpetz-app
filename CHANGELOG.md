@@ -2,6 +2,16 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.71 (29 November 2026)
+
+- Menus now show the & in names like "Run & Gun" and "Voice & Privacy" instead of dropping it.
+- When your message to an agent names another agent ("tell Codex I said …") and that agent says it needs to hear it from you, click "Send to Codex as my own request" under its answer. You see what it was asked and your own words, can change them, and send them to Codex in a new chat, as if you had typed them there; Codex does not get the other agent's note with them. Nothing else is approved by it. Agents asked for ordinary help by another agent now just help.
+- Turn on Lesson suggestions in Second Brain settings to save, edit or dismiss a work preference after a personal chat.
+- If you change the other agent's preset or permission level while the "Send to … as my own request" card is open, Send now sends nothing and shows the card again, so you can check it before you press Send.
+- You can give Second Brain notes a kind and filter your list by it.
+- When two agents share the main pet (including when an agent's pet is hidden), a quiet agent no longer puts the pet to sleep while the other agent is still working.
+- The Mac download stays on 0.7.70 for now. Version 0.7.71 is out for Windows and Linux.
+
 ## 0.7.70 (28 November 2026)
 
 - About me in Welcome and Second Brain offers five optional questions. Saved answers go with the start of each new chat when space remains after your other pins. You can edit or forget them.
