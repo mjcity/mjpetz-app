@@ -2,6 +2,11 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.72 (29 November 2026)
+
+- When you tell one agent what to say to another, you can send your own words even if the first agent never asks or gets no answer.
+- The Mac download is back in step: version 0.7.72 is out for Windows, Mac and Linux.
+
 ## 0.7.71 (29 November 2026)
 
 - Menus now show the & in names like "Run & Gun" and "Voice & Privacy" instead of dropping it.
