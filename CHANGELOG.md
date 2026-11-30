@@ -2,6 +2,11 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.73 (30 November 2026)
+
+- When you send your own request to another agent, its answer appears in the chat you sent it from, even after the ten-minute progress note.
+- After you start a new chat, a late answer to an old question is dropped without adding it to either chat.
+
 ## 0.7.72 (29 November 2026)
 
 - When you tell one agent what to say to another, you can send your own words even if the first agent never asks or gets no answer.
