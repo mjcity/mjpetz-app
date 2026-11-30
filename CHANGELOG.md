@@ -2,6 +2,12 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.74 (30 November 2026)
+
+- Desktop Run & Gun has a third stage, Night Shift: a factory at night with moving belts, six new robots, pickups and a boss. It opens after you clear Stage 2.
+- Renaming an API model in Settings now shows Save and Cancel.
+- The Agents count now stays correct while you are in a chat.
+
 ## 0.7.73 (30 November 2026)
 
 - When you send your own request to another agent, its answer appears in the chat you sent it from, even after the ten-minute progress note.
