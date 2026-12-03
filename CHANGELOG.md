@@ -2,6 +2,15 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.76 (3 December 2026)
+
+- When you hand a request to another agent, a checkbox on the card lets its answer go back to the first agent, so it can carry on. If the first agent is Antigravity, it waits for your press.
+- After another agent answers, MjPetz explains how to word a handoff when your message leaves the recipient or the request unclear.
+- After you sign Grok, Codex or Claude Code (on Windows and Linux) in to another account while MjPetz is open, New chat uses the new sign-in. You do not need to restart MjPetz.
+- Settings › Automations has an Explore tab with six ready-made automations. You can fill one in, pick a folder for it, and save it.
+- On Windows, the tray icon shows when agents are working, when an approval card is waiting for you, and when a finished answer is unread.
+- On Windows, with Desktop turned on, the chat now says when an app action was sent but MjPetz could not confirm it worked, so you can check it yourself.
+
 ## 0.7.75 (2 December 2026)
 
 - When an agent fills a form in Studio, its typing stays in the browser tab. Studio checks the field after filling it.
