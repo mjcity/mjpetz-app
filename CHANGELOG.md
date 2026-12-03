@@ -2,6 +2,12 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.75 (2 December 2026)
+
+- When an agent fills a form in Studio, its typing stays in the browser tab. Studio checks the field after filling it.
+- Windows setup lets you choose the install folder, shortcuts and whether MjPetz starts with Windows. You can review your choices before installing.
+- In Team jobs and Project mode, MjPetz checks which files a request will use and asks you when it cannot confirm the request stays within your approved folder.
+
 ## 0.7.74 (30 November 2026)
 
 - Desktop Run & Gun has a third stage, Night Shift: a factory at night with moving belts, six new robots, pickups and a boss. It opens after you clear Stage 2.
