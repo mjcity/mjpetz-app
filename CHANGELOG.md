@@ -2,6 +2,14 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.77 (4 December 2026)
+
+- New Pro pet: Blue Drizzle, a soft blue rain-cloud plush who drops into a puddle to travel between screens.
+- New on Windows (Intel and AMD PCs), free for everyone: with Desktop and Background field edits on in Settings, an agent can ask to set a text field in another app's window. You approve the window and each edit on a card that shows the text.
+- While an agent writes to a field in another window, a frame with a Stop button sits around that window. Stop ends the agent's turn and its access.
+- Reloading the chat while an answer is still arriving no longer shows the newest words twice.
+- With two Grok accounts, a message that hits the usage limit moves to your other account by itself again.
+
 ## 0.7.76 (3 December 2026)
 
 - When you hand a request to another agent, a checkbox on the card lets its answer go back to the first agent, so it can carry on. If the first agent is Antigravity, it waits for your press.
