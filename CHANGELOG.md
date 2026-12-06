@@ -2,6 +2,16 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.83 (6 December 2026)
+
+- New on Windows (Intel and AMD PCs): Muse Code. Chat with Muse Code inside MjPetz if you have it installed and signed in. MjPetz is independent and is not made or endorsed by Meta.
+- Muse Code asks before a command, and MjPetz shows the request as a card. On Auto, MjPetz can allow a low-risk request for you, and the chat says so.
+- A command you approve, or one that Auto, Full access, your own Muse Code rules, or a trusted folder's rules and hooks allow, runs with your own access to this PC and the internet. Muse Code edits files in the chat's folder without asking.
+- On Windows, while an agent is using your apps through Desktop, pressing Esc twice quickly on your keyboard stops every agent that is acting.
+- When an agent acts on another app's window through Desktop, the frame around that window now stays until the agent's turn ends. Stop is a small pill that you can hide and bring back.
+- The separate Background field edits switch is gone. Desktop is the only switch now, and it stays off until you turn it on.
+- Fixed: buttons on the see-through chat bar stopped working once your message was more than one line.
+
 ## 0.7.77 (4 December 2026)
 
 - New Pro pet: Blue Drizzle, a soft blue rain-cloud plush who drops into a puddle to travel between screens.
