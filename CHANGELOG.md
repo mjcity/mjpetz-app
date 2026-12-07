@@ -2,6 +2,11 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.85 (7 December 2026)
+
+- Watch a video an agent made, right inside MjPetz. Click it in the chat and it plays in the viewer. Sound files play too.
+- The video player under a reply can now jump to any point.
+
 ## 0.7.84 (7 December 2026)
 
 - New on Mac: Muse Code. Chat with Muse Code inside MjPetz if you have it installed and signed in. This is new on Mac and has not had a full test there yet. MjPetz is independent and is not made or endorsed by Meta.
