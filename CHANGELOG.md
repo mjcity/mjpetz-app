@@ -2,6 +2,13 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.84 (7 December 2026)
+
+- New on Mac: Muse Code. Chat with Muse Code inside MjPetz if you have it installed and signed in. This is new on Mac and has not had a full test there yet. MjPetz is independent and is not made or endorsed by Meta.
+- Muse Code asks before a command, and MjPetz shows the request as a card. Your own Muse Code rules, a trusted folder's rules and hooks, Auto or Full access can let a command run without a card.
+- A command Muse Code runs has your own access to this computer and the internet. Muse Code reads and edits files in the chat's folder without asking.
+- On Windows, the Esc-twice stop no longer uses a PowerShell script: a small program that comes with MjPetz now watches for Esc.
+
 ## 0.7.83 (6 December 2026)
 
 - New on Windows (Intel and AMD PCs): Muse Code. Chat with Muse Code inside MjPetz if you have it installed and signed in. MjPetz is independent and is not made or endorsed by Meta.
