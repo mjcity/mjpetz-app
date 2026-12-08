@@ -2,6 +2,12 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.86 (8 December 2026)
+
+- Read aloud now says a file's name instead of spelling out its whole path and symbols.
+- New on Windows (Intel and AMD PCs): MiniMax Code. Chat with MiniMax Code inside MjPetz if you have it installed and signed in. MjPetz is independent and is not made or endorsed by MiniMax.
+- MiniMax Code asks before commands it does not count as safe. It reads and edits files in the chat's folder without asking.
+
 ## 0.7.85 (7 December 2026)
 
 - Watch a video an agent made, right inside MjPetz. Click it in the chat and it plays in the viewer. Sound files play too.
