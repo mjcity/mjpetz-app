@@ -2,6 +2,16 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.94 (12 December 2026)
+
+- Settings › Connectors has a new layout: one line per connector that says whether it works, needs a sign-in or a key, or why it fails. "Select all" gives a connector to every agent in one click.
+- A custom connector can now sign you in on its own page in your browser. MjPetz checks what the server needs before adding it.
+- New connector: Suno. Sign in at suno.com and choose which agents can use it. It can only look until you let it make songs, which use your own Suno credits. Each song then asks you first, or choose "Allow for this chat" to let the agent make up to 10 songs, 40 sound effects and 10 voice clips without a card each time. Publishing, sharing and deleting always ask. MjPetz is independent and is not made or endorsed by Suno.
+- Gmail is listed in Connectors but is not available yet.
+- Muse Code: MjPetz now blocks its file edits outside the chat's folder. Before this, Muse Code could change files elsewhere on your computer without asking.
+- On Windows, with Desktop turned on, the glow now goes around the whole screen an agent is working on, with one Stop bar at the top.
+- On Windows, a document whose title contains a word like "keeper" is no longer mistaken for a password manager.
+
 ## 0.7.86 (8 December 2026)
 
 - Read aloud now says a file's name instead of spelling out its whole path and symbols.
