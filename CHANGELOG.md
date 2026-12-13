@@ -2,6 +2,13 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.96 (13 December 2026)
+
+- On a Mac, the red close button now keeps the chat closed. Before, it could open again at once. Click MjPetz in the Dock to open it.
+- Right-click a picture in the chat or the viewer to open it, copy it, save it, copy its file path or show where it is. In the Browser tab you can copy or save a page's pictures.
+- Fewer cards: for a submit, upload or close tool of a connector that runs on your own computer, you can now choose "Allow for this chat". It covers 20 calls with the same numbers and settings, then asks again. A call with a different number always asks.
+- The What's new card shows the right lines again. In the last release it showed older ones.
+
 ## 0.7.94 (12 December 2026)
 
 - Settings › Connectors has a new layout: one line per connector that says whether it works, needs a sign-in or a key, or why it fails. "Select all" gives a connector to every agent in one click.
