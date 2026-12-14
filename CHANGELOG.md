@@ -2,6 +2,12 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.98 (14 December 2026)
+
+- Muse Code: pictures it makes now show in the chat, and its links to files open, also when a folder's name has a space. MjPetz is independent and is not made or endorsed by Meta.
+- On a Mac and Linux, a file opens from the chat when an agent writes its short name with a backslash, like `out\contact.jpg`. Before, MjPetz said it could not open it.
+- On a Mac, pictures and files an agent saves in the temporary folder (`/tmp`) now open when you click them.
+
 ## 0.7.97 (14 December 2026)
 
 - Screenshots an agent takes with a tool now show in the chat, under the step that took them. Click one to see it big. Pictures of your own screen that MjPetz gave the agent are still never shown or kept.
