@@ -2,6 +2,15 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.97 (14 December 2026)
+
+- Screenshots an agent takes with a tool now show in the chat, under the step that took them. Click one to see it big. Pictures of your own screen that MjPetz gave the agent are still never shown or kept.
+- Sounds and videos an agent makes play in the chat: a sound file's card has a Play button, and a finished video plays right under the reply.
+- Teams, Board: click a task to give it an owner, notes and steps you can tick off. The agent who owns it sees them the next time you message it in Teams.
+- A new start is simpler: Welcome asks where your agents should work, or you can skip it and just chat. An empty MjPetz workspace folder no longer shows in the side panel.
+- Settings, Appearance: the font lists now show every font installed on your computer.
+- Links to files an agent made open more often, also from a folder inside your project. A file outside your project asks you first, and a link that cannot open says why.
+
 ## 0.7.96 (13 December 2026)
 
 - On a Mac, the red close button now keeps the chat closed. Before, it could open again at once. Click MjPetz in the Dock to open it.
