@@ -2,6 +2,12 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.7.99 (14 December 2026)
+
+- An old chat opens as normal messages again, not as one long list of steps. When a chat gets very long, MjPetz drops old step details before any messages.
+- File viewer: every picture or file you open has its own close button, and Source shows only where it does something.
+- New, and off until you turn it on: Settings, Second Brain, Learn from finished tasks. After a longer task, MjPetz's brain may suggest one lesson. It is saved only if you choose Save.
+
 ## 0.7.98 (14 December 2026)
 
 - Muse Code: pictures it makes now show in the chat, and its links to files open, also when a folder's name has a space. MjPetz is independent and is not made or endorsed by Meta.
