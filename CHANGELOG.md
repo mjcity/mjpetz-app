@@ -2,6 +2,12 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.8.1 (15 December 2026)
+
+- Rename a chat from its header: click the chat's title at the top, type the new name and press Enter. The new … button beside it has the same menu as the chat in the sidebar.
+- New to MjPetz? You start with chats, agents and folders. The rest appears after a few replies, or at once with Show everything at the bottom of the sidebar or in Settings, Appearance.
+- Learn from finished tasks now skips an agent that already reviews its own work, so a task is never reviewed twice. Games stays in the sidebar for everyone.
+
 ## 0.8.0 (15 December 2026)
 
 - New for everyone on Windows: your agents can use your whole computer. Turn it on in Settings, Connectors, Use my whole computer. It is off until you do.
