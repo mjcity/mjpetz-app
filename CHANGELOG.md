@@ -2,6 +2,12 @@
 
 What changed in each MjPetz release, in plain words. The newest release is at the top.
 
+## 0.8.0 (15 December 2026)
+
+- New for everyone on Windows: your agents can use your whole computer. Turn it on in Settings, Connectors, Use my whole computer. It is off until you do.
+- Your agent sees pictures of your screen and uses your apps in the background, without taking your mouse. Press Stop, or Esc twice, to end it.
+- Password fields and sign-ins stay greyed out, and sending, deleting, paying or installing still asks you first. Most agents can use it; MjPetz's own brain cannot yet.
+
 ## 0.7.99 (14 December 2026)
 
 - An old chat opens as normal messages again, not as one long list of steps. When a chat gets very long, MjPetz drops old step details before any messages.
